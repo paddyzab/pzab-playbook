@@ -1,0 +1,14 @@
+{
+  "name": "pzab-playbook",
+  "displayName": "PZAB Product & Engineering Playbook",
+  "version": "1.0.0",
+  "logo": "assets/logo.png",
+  "description": "Reusable product-engineering operating system: 3-role parallel ensemble reviews, measurable UX/UI KPI audits, 4-layer Testing Trophy verification, atomic release cutoffs, GitHub Roadmap triage, and live bidirectional playbook evolution.",
+  "author": "pzab",
+  "repository": "https://github.com/paddyzab/pzab-playbook",
+  "suggestedPrompts": [
+    "Run an ensemble review on the current state of this feature before release",
+    "Audit our UI against UX KPI budgets (VCD, C2V, IA-Depth, PCR, CPPI) and simplify",
+    "Capture this lesson into pzab-playbook and sync the playbook repo"
+  ]
+}
